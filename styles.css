@@ -71,15 +71,23 @@ body {
 /* Logo container styling */
 .logo-container {
     position: relative;
-    display: inline-block;
-    margin-bottom: 2rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    /* Adding a subtle glow effect to frame the logo nicely */
+    background: var(--primary-light);
+    padding: 1rem;
+    border-radius: 50%;
 }
 
 .logo {
-    width: 120px;
-    height: 120px;
-    filter: drop-shadow(0 4px 6px rgba(16, 185, 129, 0.15));
-    animation: pulseLogo 3s ease-in-out infinite alternate;
+    /* Switch to fluid width with a maximum constraint */
+    width: 65px; 
+    height: auto; /* Crucial for maintaining SVG aspect ratio */
+    max-width: 100%;
+    filter: drop-shadow(0 8px 16px rgba(16, 185, 129, 0.2));
+    animation: pulseLogo 4s ease-in-out infinite alternate;
 }
 
 /* Brand badge */
